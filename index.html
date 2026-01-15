@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee CRUD Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>Employee Management</h2>
+        
+        <div class="input-field">
+            <label for="userName">Full Name</label>
+            <input type="text" id="userName" placeholder="Enter name...">
+        </div>
+
+        <div class="input-field">
+            <label for="userCity">City</label>
+            <input type="text" id="userCity" placeholder="Enter city...">
+        </div>
+
+        <div class="input-field">
+            <label for="userSalary">Salary</label>
+            <input type="number" id="userSalary" placeholder="Enter salary...">
+        </div>
+
+        <div class="form-action-buttons">
+            <button type="submit" class="btn-submit">Submit</button>
+        </div>
+    </div>
+
+    <div class="table-container">
+        <table class="list" id="employeeList">
+            <thead>
+                <tr>
+                    <th>Full Name</th>
+                    <th>City</th>
+                    <th>Salary</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                </tbody>
+        </table>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
